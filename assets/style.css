@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.font-rubik {
+    font-family: "Rubik", sans-serif;
+}
+.btn {
+    background-color: #4f9e6a;
+    border: none;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+header {
+    background-color: white;
+    padding: 20px 0;
+}
+
+nav {
+    width: 75%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+}
+
+#banner {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.banner-bg {
+    width: 100%;
+}
+
+.banner-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 700px;
+}
+
+.badge {
+    background: white;
+    color: #4f9e6a;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.banner-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.banner-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.banner-btn {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
