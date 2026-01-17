@@ -6,6 +6,37 @@
 .font-rubik {
     font-family: "Rubik", sans-serif;
 }
+
+
+
+
+
+/* ================= BUTTON HOVER EFFECT ================= */
+
+.btn,
+.btn-outline {
+    transition: all 0.3s ease;
+}
+
+/* solid buttons */
+.btn:hover {
+    background-color: #00faaf;
+    transform: translateY(-2px);
+}
+
+/* outline button */
+.btn-outline:hover {
+    background-color: #ffffff;
+    color: #4f9e6a;
+    transform: translateY(-2px);
+}
+
+
+
+
+
+
+
 .btn {
     background-color: #4f9e6a;
     border: none;
@@ -90,4 +121,91 @@ nav {
     display: flex;
     justify-content: center;
     gap: 20px;
+}
+
+#notes {
+    background-color: #f8f9fb;
+    padding: 80px 0;
+}
+
+#notes h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.section-text {
+    color: #666;
+    margin-bottom: 50px;
+}
+
+.notes-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    padding: 30px 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 16px 32px #0000001f;
+}
+
+.card h3 {
+    margin: 15px 0;
+}
+
+#solution {
+    width: 75%;
+    margin: 100px auto;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.solution-tag {
+    color: #4f9e6a;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.solution-content h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.solution-content ul {
+    list-style: none;
+}
+
+.solution-content li {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+#cta {
+    width: 70%;
+    margin: 100px auto;
+    background: #f3f4f6;
+    padding: 60px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#cta h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.small-text {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+footer {
+    background: #071a2f;
+    color: white;
+    padding: 50px 0;
+    text-align: center;
 }
